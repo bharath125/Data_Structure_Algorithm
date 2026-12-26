@@ -1,6 +1,6 @@
 ## CountingSubarraysEasy
 ## time complexity
-## best time
+## best
 
 
 
