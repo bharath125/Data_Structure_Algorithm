@@ -1,5 +1,5 @@
 ## CountingSubarraysEasy
-## time complexity
+## time 
 
 
 
