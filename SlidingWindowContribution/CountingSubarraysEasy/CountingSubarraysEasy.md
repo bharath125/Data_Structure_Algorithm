@@ -1,6 +1,6 @@
-## CountingSubarraysEasy
+# CountingSubarraysEasy
 
-
+## Brute force approach.
 
 
 
