@@ -18,7 +18,7 @@ Input:
 A = [1, 2, 3, 4, 5]
 B = 4
 
-Ouput=
+Ouput
 6
 ```
 ## My brute force approach.
