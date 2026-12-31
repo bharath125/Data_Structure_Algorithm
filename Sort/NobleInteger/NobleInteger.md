@@ -12,5 +12,14 @@ Problem Constraints
 1 <= |A| <= 2*105
 -108 <= A[i] <= 108
 
+Input:
+A = [3, 2, 1, 3]
+
+Output:
+1
+
+Explanation :
+
+ For integer 2, there are 2 greater elements in the array..
 
 ```
