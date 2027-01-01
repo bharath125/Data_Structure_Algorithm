@@ -23,3 +23,4 @@ Explanation :
  For integer 2, there are 2 greater elements in the array..
 
 ```
+## My brute force approach.
