@@ -24,3 +24,4 @@ Explanation :
 
 ```
 ## My brute force approach.
+- Initiate a variable n = len(A)
